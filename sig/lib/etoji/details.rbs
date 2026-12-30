@@ -1,0 +1,12 @@
+module Etoji
+  class Details
+    attr_reader year: Integer
+    attr_reader jikkan: Jikkan::Kan
+    attr_reader jyunishi: Jyunishi::Animal
+
+    def initialize: (year: Integer, jikkan: Jikkan::Kan, jyunishi: Jyunishi::Animal) -> void
+    def character: -> String
+    def reading: -> String
+    def emoji: -> String
+  end
+end
