@@ -5,6 +5,8 @@
 
 Simple 干支(eto) library
 
+Requires Ruby 3.3 or later. CI covers Ruby 3.3, 3.4, 4.0, and 4.1.
+
 ## Usage
 
 ```ruby
