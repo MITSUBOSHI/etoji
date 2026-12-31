@@ -72,6 +72,23 @@ years, reversed search bounds, and requested neighbors outside this range raise
 `Etoji::Error`. Calculations use the supplied calendar year; they do not adjust
 for Lunar New Year or the beginning of spring.
 
+## Development
+
+Use Ruby 4.1.0 and Bundler 4.1.4 for development. Ruby 3.3 remains the minimum
+supported runtime.
+
+```sh
+gem install bundler -v 4.1.4
+bundle _4.1.4_ update --all
+bundle _4.1.4_ exec rake
+bundle _4.1.4_ exec steep check
+```
+
+Development dependencies start at Rake 13.4.2, RSpec 3.13.2, RBS 4.4.1, and
+Steep 2.2.1, allowing patch updates. The runtime dependency is JSON 3.3.2 or
+later within 3.x. `Gemfile.lock` remains local; CI resolves the declared
+constraints on each supported Ruby version.
+
 ## License
 
 The gem is available as open source under the terms of the [MIT License](https://opensource.org/licenses/MIT).

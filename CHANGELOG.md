@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+
+- Update JSON to 3.3.2 or later within 3.x, and refresh Rake, RSpec, RBS, and Steep.
+- Use Bundler 4.1.4 and current GitHub Actions releases in CI.
+
 ## 0.4.0
 
 ### Added
